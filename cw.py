@@ -1,29 +1,26 @@
-class Student():
-   name = ""
-   age = 12
-   schoolclass = "6th A"
-   house = "Sapphire"
-   classteacher = "Poonam Ma'am"
 
-   def _init_(self):
-        print("Making a new student")
+class Book():
+    name = ""
+    year =  ""
+    author = "Enid Blython"
+
+    def __init__(self):
+        print("Making a new book!")
     
-   def change_details(self):  
-        print("Enter your age: ")
-        self.age = int(input())
-        print("Enter the name of the student: ")
-        self.name = input()
-
-   def show_details(self):
-        print("The details of the student are :")
+    def book_info(self):
+        self.name = input("What is the name of the book?")
+        self.year = int(input("What year was the book made in?"))
+        self.author = input("What is the name of the author?")
+    
+    def show_info(self):
+        print("These are the details of the book: ")
         print(self.name)
-        print(self.age)
+        print(self.year)
+        print(self.author)
 
-Aabha = Student()
-Aabha.change_details()
-Aabha.show_details()
-Shivani = Student()
+Harry_potter = Book()
+Harry_potter.book_info()
+Harry_potter.show_info()
+Monster_High = Book()
 
-
-
-      
+        
